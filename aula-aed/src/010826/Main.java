@@ -3,7 +3,7 @@ import java.util.Scanner;
 public class Main {
 
     public static Scanner entrada = new Scanner(System.in);
-
+            
     public static int lerInteiro(String msg) {
         System.out.print(msg);
         return entrada.nextInt();
@@ -11,9 +11,9 @@ public class Main {
 
     public static void main(String[] args) {
         int n = lerInteiro("Digite um número (0 para encerrar): ");
-        int soma = 0;
-        int count = 0;
-        int maior = n;
+        int soma = 0;           
+        int count = 0;          
+        int maior = n;          
 
         while (n != 0) {
             soma += n;

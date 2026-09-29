@@ -1,7 +1,6 @@
 import java.util.Scanner;
 
 public class Main06 {
-
     public static Scanner entrada = new Scanner(System.in);
 
     public static int lerInteiro(String msg) {

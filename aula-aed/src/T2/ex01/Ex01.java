@@ -12,7 +12,7 @@ public class Ex01 {
     }
 
     public static void main(String[] args) {
-        int n = 5;
+        int n;
 
         n = InteiroPositivo("");
 
@@ -22,5 +22,5 @@ public class Ex01 {
             }
             System.out.println();
         }
-    }
+    } 
 }

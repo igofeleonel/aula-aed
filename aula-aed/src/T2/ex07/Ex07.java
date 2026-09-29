@@ -26,11 +26,11 @@ public class Ex07 {
                     eprimo++;
                 }
             }
-
+                 
             if (eprimo == 2) {
                 System.out.println(i);
             }
-
+            
             eprimo = 0;
         }
     }

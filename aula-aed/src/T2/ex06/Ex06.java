@@ -12,11 +12,12 @@ public class Ex06 {
     }
 
     public static void main(String[] args) {
-        int n = 5;
+        int n = 0;
 
         n = InteiroPositivo("");
 
         for (int linhas = 1; linhas <= n; linhas++) {
+            
             for (int posicaoColuna = 1; posicaoColuna <= n; posicaoColuna++) {
                 if (linhas == 1 || linhas == n || posicaoColuna == 1 || posicaoColuna == n) {
                     System.out.print("*");

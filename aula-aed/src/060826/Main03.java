@@ -11,12 +11,12 @@ public class Main03 {
 
     public static void main(String[] args) {
         int n = lerInteiro("");
-        int[] ids = new int[n];
+        int[] idx = new int[n];
         double[] medias = new double[n];
         String[] status = new String[n];
 
         for (int i = 0; i < n; i++) {
-            ids[i] = lerInteiro("");
+            idx[i] = lerInteiro("");
             int nota1 = lerInteiro("");
             int nota2 = lerInteiro("");
             int nota3 = lerInteiro("");
@@ -35,7 +35,7 @@ public class Main03 {
         System.out.println("--------------------");
 
         for (int i = 0; i < n; i++) {
-            System.out.printf("%d\t%.2f\t%s\n", ids[i], medias[i], status[i]);
+            System.out.printf("%d\t%.2f\t%s\n", idx[i], medias[i], status[i]);
         }
     }
 }

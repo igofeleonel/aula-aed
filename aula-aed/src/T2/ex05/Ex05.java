@@ -15,7 +15,7 @@ public class Ex05 {
         int n;
 
         n = lerInteiro("");
-
+             
         for (int linhas_numero = 1; linhas_numero <= n; linhas_numero++) {
             for (int linhas_coluna = 1; linhas_coluna <= linhas_numero; linhas_coluna++) {
                 System.out.print(linhas_coluna + " ");

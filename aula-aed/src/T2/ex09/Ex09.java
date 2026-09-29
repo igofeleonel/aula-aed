@@ -5,43 +5,35 @@ public class Ex09 {
     public static Scanner entrada = new Scanner(System.in);
 
     public static int lerInteiro(String msg) {
-        int valores_inteiros;
+        int InteiroPositivo;
         System.out.print(msg);
-        valores_inteiros = entrada.nextInt();
-        return valores_inteiros;
+        InteiroPositivo = entrada.nextInt();
+        return InteiroPositivo;
     }
+    
+    public static void main(String[] agrs) {
+        int x, y;
+        int n;
 
-    public static void main(String[] args) {
+        x = lerInteiro("");
+        y = lerInteiro("");
 
-        int i;
-
-        int valor01 = lerInteiro("");
-        int valor02 = lerInteiro("");
-
-        int x = Math.min(valor01, valor02);
-        int y = Math.max(valor01, valor02);
-
-        for (i = x; i <= y; i++) {
-            if (ePerfeito(i)) {
-                System.out.println(i);
+        for (n = x; n <= y; n++) {
+            if (ePerfeito(n)) {
+                System.out.println(n);
             }
         }
     }
 
-    public static boolean ePerfeito(int numero) {
-        int i;
+    public static boolean ePerfeito(int x) {
         int somaDivisores = 0;
 
-        if (numero <= 1) {
-            return false;
-        }
-
-        for (i = 1; i <= numero / 2; i++) {
-            if (numero % i == 0) {
-                somaDivisores += i;
-            }
-        }
-
-        return somaDivisores == numero;
-    }
-}
+        // Otimização: Vai até x/2 porque nenhum número tem divisor maior que sua metade matmático 
+        for (int i = 1; i <= (x / 2); i++) {
+            if (x % i == 0) {
+                somaDivisores = somaDivisores + i;
+            }           
+        }                
+        return (x == somaDivisores);            
+    }              
+}   

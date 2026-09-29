@@ -33,10 +33,10 @@ public class Main09 {
                 if (valor_2 != 0) {
                     resultado = valor_1 / valor_2;
                     System.out.println(resultado);  
-                } else {
+                } else {            
                     System.out.println("Erro ao divisão por zero!");
-                }
-                break;
+                }                 
+                break;          
             default:
                 System.out.println("Operador inválido");
         }

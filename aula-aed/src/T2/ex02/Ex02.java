@@ -12,8 +12,8 @@ public class Ex02 {
     }
 
     public static void main(String[] args) {
-        int n = 5;
-
+        int n = 0;
+        
         n = InteiroPositivo("");
 
         for (int qtde_asteriscos = 1; qtde_asteriscos <= n; qtde_asteriscos++) {

@@ -10,7 +10,7 @@ public class Main13 {
         valores_inteiros = entrada.nextInt();
         return valores_inteiros;
     }
-
+    
     public static void main(String[] args) {
         int i = lerInteiro(""), cont = 0, j;
         int[] valor;

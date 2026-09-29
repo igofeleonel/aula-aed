@@ -12,15 +12,13 @@ public class Ex10 {
     }
 
     public static void main(String[] args) {
-
         int somaNum;
         int i;
         int somaDivisores;
 
         somaNum = lerInteiro("");
-
-        do {
-
+    
+        while (true) {
             somaDivisores = 0;
 
             for (i = 1; i < somaNum; i++) {
@@ -28,14 +26,14 @@ public class Ex10 {
                     somaDivisores = somaDivisores + i;
                 }
             }
-
-            if (somaDivisores != somaNum) {
-                somaNum++;
+                
+            if (somaDivisores == somaNum) {
+                System.out.println(somaNum);
+                break;
             }
-
-        } while (somaDivisores != somaNum);
-
-        System.out.println(somaNum);
-
+            
+            // Passa para o próximo número caso o atual não seja perfeito.
+            somaNum++;
+        }
     }
 }

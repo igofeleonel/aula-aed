@@ -13,8 +13,7 @@ public class Main08 {
 
     public static void main(String[] args) {
         int i;
-        int n = 0;
-        int k = 0;
+        int n, k = 0;
 
         n = lerInteiro("");
         k = lerInteiro("");

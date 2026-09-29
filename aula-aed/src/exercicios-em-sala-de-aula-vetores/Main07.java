@@ -61,7 +61,7 @@ public class Main07 {
                 cont++;
             }
         }
-
+        
         System.out.println("]");
 
     }

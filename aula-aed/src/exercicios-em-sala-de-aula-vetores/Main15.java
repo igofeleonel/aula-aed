@@ -10,13 +10,13 @@ public class Main15 {
         valores_inteiros = entrada.nextInt();
         return valores_inteiros;
     }
-
+    
     public static int[] alocarInteiros(int tam) {
         int[] v;
         v = new int[tam];
         return v;
     }
-
+    
     public static void main(String[] args) {
         int[] resultado;
         resultado = alocarInteiros(50);

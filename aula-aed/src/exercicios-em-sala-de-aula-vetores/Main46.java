@@ -66,16 +66,14 @@ public class Main46 {
 
     // Exercise 25 - Função obterPosicaoLogico
 
-    // public static int obterPosicaoLogico(boolean[] v, boolean valor, int
-    // pos_inicial) {
-
-    // for (int i = pos_inicial; i < v.length; i++) {
-    // if (v[i] == valor) {
-    // return i;
-    // }
-    // }
-
-    // }
+    public static int obterPosicaoLogico(boolean[] v, boolean valor, int pos_inicial) {
+        for (int i = pos_inicial; i < v.length; i++) {
+            if (v[i] == valor) {
+                return i;
+            }
+        }
+        return -1;
+    }
 
     // Exercise 46 Valores iguais
     public static boolean valoresIguais(int[] v1, int[] v2) {
@@ -94,6 +92,12 @@ public class Main46 {
     }
 
     public static void main(String[] args) {
+        boolean[] vetor_logico = { true, false, false, true, true, true, false, false, false };
+
+        int Posicao_Logico = obterPosicaoLogico(vetor_logico, true, 3);
+
+        int Posicao_logico = obterPosicaoLogico(vetor_logico, true, 6);
+
         int[] numeros = { 5, 8, 4, 3, 2, 8, 2, 9, 3, 4, 9, 2 };
         double[] numerosReais = { 1.0, 2.1, 3.2, 4.3, 5.4, 4.3, 3.2, 2.1, 1.0 };
 

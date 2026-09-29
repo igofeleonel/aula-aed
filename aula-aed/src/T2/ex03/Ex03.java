@@ -12,7 +12,7 @@ public class Ex03 {
     }
 
     public static void main(String[] args) {
-        int n = 5;
+        int n = 0;
 
         n = InteiroPositivo("");
 

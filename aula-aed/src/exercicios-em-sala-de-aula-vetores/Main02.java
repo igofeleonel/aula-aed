@@ -10,14 +10,14 @@ public class Main02 {
         valores_inteiros = entrada.nextInt();
         return valores_inteiros;
     }
-
+        
     public static void main(String[] args) {
         int i;
         int[] valorA, valorB, valorC;
         valorA = new int[10];
         valorB = new int[10];
         valorC = new int[10];
-
+        
         for (i = 0; i < valorA.length; i++) {
             valorA[i] = lerInteiro("");
         }
