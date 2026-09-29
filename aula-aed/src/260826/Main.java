@@ -4,6 +4,7 @@ public class Main {
         int n_linhas = A.length;
         int n_colunas = B[0].length;
 
+<<<<<<< HEAD
         // Declaração da matriz
         int[][] C = new int[n_linhas][n_colunas];
 
@@ -133,6 +134,12 @@ public class Main {
         for (int i = 0; i < n_linhas; i++) {
             for (int j = 0; j < n_colunas; j++) {
                 C[i][j] = A[i][j] + B[i][j];
+=======
+    public static void mostrarMatriz(int[][] matriz) {
+        for (int i = 0; i < m.length; i++) {
+            for (int j = 0; j < m[i].length; j++) {
+                m[i][j] = valor;
+>>>>>>> c07559b08b76110d46b625cfbe360e109f42390d
             }
         }
 
@@ -170,7 +177,26 @@ public class Main {
         }
     }
 
+<<<<<<< HEAD
     public static int[][] obterMatrizComBorda(int n_linhas, int n_colunas) {
+=======
+
+    public static int[][] obterMatrizIdentidade(int ordem)  {
+        // Declaração da matriz e alocação da matriz
+        int[][] matriz = new int[ordem][ordem];
+
+        // Preenche a diagnoal principal
+        for (int i = 0; i < ordem; i++) {
+            matriz[i][i] = 1;
+        }
+
+
+        // Retorno da matriz
+        return matriz;
+    }
+
+    public static int[][] obterMatrizComBordaUm(int n_linhas, int n_colunas ) {
+>>>>>>> c07559b08b76110d46b625cfbe360e109f42390d
         // Declaração da matriz
         int[][] matriz;
 
@@ -178,23 +204,65 @@ public class Main {
         matriz = new int[n_linhas][n_colunas];
 
         // Preenchimento dos valores
+<<<<<<< HEAD
         for (int j = 0; j < n_colunas; j++) {
             matriz[0][j] = 1;
         }
 
+=======
+        for (int j=0; j < n_colunas; j++) {
+            // linha superior 
+            matriz[0][j] = 1;
+            // linha inferior
+            matriz[n_linhas-1][j] = 1;
+        }
+
+        for (int i = 0; i < n_linhas; i++) {
+            // coluna esquerda
+            matriz[i][0] = 1;
+            // coluna direita
+            matriz[i][n_colunas-1] =1;
+        }
+
+        return matriz;
+
+    }
+
+    public static  int[][] obterMatrizComBorda(int n_linhas, int n_colunas)  {
+        // Declaração da matriz
+        int[][] matriz;
+
+        // Alocação da matriz
+        matriz = new int[n_linhas][n_colunas];
+
+        // Preenchimento dos valores
+        for (int j=0; j < n_colunas; j++) {
+            matriz[0][j] = 1;
+        }
+
+
+>>>>>>> c07559b08b76110d46b625cfbe360e109f42390d
         // Retorno da matriz
         return matriz;
     }
 
+<<<<<<< HEAD
     public static void preencherMatriz(int[][] matriz, int valor) {
         for (int i = 0; i < matriz.length; i++) {
             for (int j = 0; j < matriz[i].length; j++) {
+=======
+
+    public static void preencherMatriz(int[][] matriz, int valor) {
+        for (int i = 0; i < matriz.length; i++) {
+            for (int j = 0; j < matriz[i].length;  j++) {
+>>>>>>> c07559b08b76110d46b625cfbe360e109f42390d
                 matriz[i][j] = valor;
             }
         }
     }
 
     public static void main(String[] args) {
+<<<<<<< HEAD
         // Declaração de matriz
         int[][] matriz_A = { { 1, 2 },
                 { 3, 4 } };
@@ -218,5 +286,31 @@ public class Main {
 
         // Valor
         int valor = 45;
+=======
+
+        // Declaração de matriz
+        int[][] m;
+
+        int[][] matriz = new int[3][3];
+
+        // Alocação da matriz
+        // m = new int[4][9];
+        // m = new int[7][1];
+        // m = new int[8][12];
+        m = new int[7][7];
+
+        // Valor
+        int valor = 45;
+
+        // Preenche a matriz com valor
+        preencherMatriz(matriz, 0);
+        System.out.println("Matriz com valor fixo");
+        // Mostrar a matriz
+        mostrarMatriz(m);
+
+
+        preencherMatriz(m, 10);
+        mostrarMatriz(m);
+>>>>>>> c07559b08b76110d46b625cfbe360e109f42390d
     }
 }
