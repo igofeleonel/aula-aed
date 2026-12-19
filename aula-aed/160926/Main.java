@@ -1,7 +1,6 @@
 import java.util.Scanner;
 
 public class Main {
-
     public static String substituir(String s, char antigo, char novo) {
         // TODO: implemente a substituição de caracteres aqui
         String palavra = "";
@@ -18,7 +17,7 @@ public class Main {
 
         return palavra;
     }
-            
+
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 

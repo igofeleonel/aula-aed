@@ -1,16 +1,16 @@
-public class TabelaVerdade {
+public class TabelaVerdade {        
     public static boolean bitTest(int value, int position) {
-        int bit = (value >> position) & 1;
+        int bit = (value >> position) & 1;      
 
-        if (bit != 0) {
-            return true;
-        } else {
-            return false;
+        if (bit != 0) {     
+            return true;        
+        } else {        
+            return false;       
         }
     }
 
     public static boolean expressao4(boolean A, boolean B, boolean C, boolean D) {
-        boolean R;
+        boolean R;          
 
         R = !A && !B && !C && !D ||
                 !A && B && C && !D ||

@@ -23,11 +23,11 @@ public class Main {
     }
 }
 ```
-
+        
 ## Objetivo
 
 Desenvolver o raciocínio lógico, compreender os fundamentos da programação e aplicar conceitos de algoritmos na resolução de problemas computacionais.
 
 ---
-
+        
 **IFPR – Campus Cascavel | TADS | 2026**

@@ -1,7 +1,6 @@
 import java.util.Scanner;
 
 public class Ex10 {
-
     public static Scanner entrada = new Scanner(System.in);
 
     public static int lerInteiro(String mensagem) {
@@ -15,9 +14,9 @@ public class Ex10 {
         int somaNum;
         int i;
         int somaDivisores;
-
+            
         somaNum = lerInteiro("");
-    
+
         while (true) {
             somaDivisores = 0;
 
@@ -26,12 +25,12 @@ public class Ex10 {
                     somaDivisores = somaDivisores + i;
                 }
             }
-                
+
             if (somaDivisores == somaNum) {
                 System.out.println(somaNum);
                 break;
             }
-            
+
             // Passa para o próximo número caso o atual não seja perfeito.
             somaNum++;
         }

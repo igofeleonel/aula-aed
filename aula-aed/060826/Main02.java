@@ -4,11 +4,11 @@ public class Main02 {
     public static Scanner entrada = new Scanner(System.in);
 
     public static double lerInteiro(String msg) {
-        double valor_inteiro;       
-        System.out.print(msg);      
-        valor_inteiro = entrada.nextDouble();       
-        return valor_inteiro;       
-    }               
+        double valor_inteiro;
+        System.out.print(msg);
+        valor_inteiro = entrada.nextDouble();
+        return valor_inteiro;
+    }
 
     public static void main(String[] args) {
 
@@ -49,4 +49,4 @@ public class Main02 {
             }
         }
     }
-}           
+}

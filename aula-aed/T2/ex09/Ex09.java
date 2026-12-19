@@ -1,16 +1,16 @@
 import java.util.Scanner;
 
 public class Ex09 {
-
+        
     public static Scanner entrada = new Scanner(System.in);
 
     public static int lerInteiro(String msg) {
-        int InteiroPositivo;
+        int valor_inteiro;
         System.out.print(msg);
-        InteiroPositivo = entrada.nextInt();
-        return InteiroPositivo;
+        valor_inteiro = entrada.nextInt();
+        return valor_inteiro;
     }
-        
+
     public static void main(String[] agrs) {
         int x, y;
         int n;
@@ -28,12 +28,13 @@ public class Ex09 {
     public static boolean ePerfeito(int x) {
         int somaDivisores = 0;
 
-        // Otimização: Vai até x/2 porque nenhum número tem divisor maior que sua metade matmático 
+        // Otimização: Vai até x/2 porque nenhum número tem divisor maior que sua metade
+        // matmático
         for (int i = 1; i <= (x / 2); i++) {
             if (x % i == 0) {
                 somaDivisores = somaDivisores + i;
-            }           
-        }                
-        return (x == somaDivisores);            
-    }              
-}   
+            }
+        }
+        return (x == somaDivisores);
+    }
+}

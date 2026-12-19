@@ -1,10 +1,8 @@
-import java.util.Locale;
 import java.util.Scanner;
 
 public class Main {
+    public static Scanner entrada = new Scanner(System.in);
 
-    public static Scanner entrada = new Scanner(System.in).useLocale(Locale.US);
-            
     public static String lerString(String mensagem) {
         // Variáveis
         String frase;

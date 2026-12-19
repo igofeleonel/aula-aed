@@ -16,11 +16,11 @@ public class Main {
         int[] nota;
         int qtde_notas, soma_notas = 0;
         float media_turma;
-
+            
         System.out.println("Quantos notas serao digitados?");
         qtde_notas = entrada.nextInt();
         nota = new int[qtde_notas];
-                
+
         for (int i = 0; i < qtde_notas; i++) {
             nota[i] = entrada.nextInt();
             soma_notas += nota[i];

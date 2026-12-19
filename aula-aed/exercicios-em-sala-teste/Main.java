@@ -10,7 +10,7 @@ public class Main {
         valores_inteiro = entrada.nextInt();
         return valores_inteiro;
     }
-        
+
     public static void main(String[] args) {
         int[] resultado;
         // resultado = alocarValor();

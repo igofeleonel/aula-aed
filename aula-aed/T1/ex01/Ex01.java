@@ -9,7 +9,7 @@ public class Ex01 {
         valor_inteiro = entrada.nextInt();
         return valor_inteiro;
     }
-        
+
     public static void main(String[] args) {
         System.out.print("a: ");
         double a = entrada.nextDouble();

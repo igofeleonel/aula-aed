@@ -17,7 +17,7 @@ public class Main {
         valor_inteiro = entrada.nextInt();
         return valor_inteiro;
     }
-
+              
     public static int fatorial(int X) {
         int valor_fatorial = 1;
         int i;

@@ -11,7 +11,7 @@ public class Main_1003 {
         // entrada
         A = entrada.nextInt();
         B = entrada.nextInt();
-        
+
         // processamento
         soma = A + B;
         // saída

@@ -57,7 +57,7 @@ public class RAMvsDisco {
                 bytesLidos += bytesRead;
             }
         }
-
+            
         long fim = System.currentTimeMillis();
         long tempo = fim - inicio;
         System.out.printf("Lidos %d MB do disco em %d ms.\n\n",
@@ -106,7 +106,7 @@ public class RAMvsDisco {
                 dadosEmMemoria.length / (1024 * 1024), (fim - inicio), soma);
         return tempo;
     }
-        
+
     public static void deletarArquivoTemporario() {
         if (arquivo.exists()) {
             if (arquivo.delete()) {
@@ -119,7 +119,7 @@ public class RAMvsDisco {
 
     public static void main(String[] args) {
         long tempoDisco, tempoRAM;
-        try {
+        try {               
             // Etapa 1: Preparação
             if (!arquivo.exists()) {
                 criarArquivoTemporario();
@@ -131,7 +131,7 @@ public class RAMvsDisco {
 
             // Etapa 3: Teste de Leitura do Disco (2ª vez - "Cache Quente")
             testeLeituraDiscoCacheQuente();
-                
+
             // Etapa 4: Teste de Leitura da RAM
             tempoRAM = testeLeituraRAM();
 

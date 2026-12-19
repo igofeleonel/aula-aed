@@ -7,19 +7,19 @@ public class Main {
         System.out.print(msg);
         return entrada.nextInt();
     }
-
+        
     public static void main(String[] args) {
         int n = lerInteiro("Digite um número (0 para encerrar): ");
         int soma = 0;
         int count = 0;
-        int maior = n;
+        int maior = n;          
 
         while (n != 0) {
-            soma += n;
-            count += 1;
+            soma += n;      
+            count += 1;     
             if (n > maior) {
                 maior = n;
-            }
+            }       
             n = lerInteiro("Digite um número (0 para encerrar):");
         }
 

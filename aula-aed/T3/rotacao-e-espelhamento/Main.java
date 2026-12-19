@@ -151,7 +151,7 @@ public class Main {
                     imgArq.newLine();
                     break;
                 default:
-                    throw new AssertionError();
+                    break;
             }
 
             // Percorre a matriz e escreve os pixels no arquivo

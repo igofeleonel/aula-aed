@@ -18,7 +18,7 @@ public class Main {
             System.err.print("Erro no arquivo");
         }
     }
-
+        
     public static void lerArquivo() {
         try {
             FileReader arquivo = new FileReader("dados.txt");
